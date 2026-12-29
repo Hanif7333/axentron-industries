@@ -1,0 +1,10 @@
+﻿{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/about", "destination": "/public/about.html" },
+    { "source": "/projects", "destination": "/public/projects.html" },
+    { "source": "/services", "destination": "/public/services.html" },
+    { "source": "/technologies", "destination": "/public/technologies.html" },
+    { "source": "/contact", "destination": "/public/contact.html" }
+  ]
+}
