@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AXENTRON INDUSTRIES | Next-Gen Industrial Engineering & AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+  <!-- TOP UTILITY BAR -->
+
+  <!-- NAVBAR WITH TOP HEADER LOGO -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/85 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-2.5 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3 group select-none">
+        <div class="relative flex items-center gap-3">
+          <img src="/assets/images/cklogo.png" alt="AXENTRON INDUSTRIES" onerror="this.onerror=null; this.src='/assets/images/ax.png';" class="h-10 sm:h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="/" class="py-1 border-b-2 border-sky-600 text-sky-600 font-bold transition-all">Home</a>
+        <a href="/about" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">About Us</a>
+        <a href="/services" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Services</a>
+        <a href="/technologies" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Technologies</a>
+        <a href="/projects" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Projects</a>
+        <a href="/contact" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Contact</a>
+      </nav>
+      <a href="/contact" class="hidden sm:inline-flex px-6 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-blue-700 to-indigo-600 hover:from-blue-800 hover:to-indigo-700 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300">
+        Get in Touch
+      </a>
+
+      <button id="menuBtn" class="md:hidden p-2 text-slate-700 hover:text-sky-600 transition-colors">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 animate-fade-in shadow-lg">
+      <a href="/" class="block font-bold text-sky-600 py-1">Home</a>
+      <a href="/about" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">About Us</a>
+      <a href="/services" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Services</a>
+      <a href="/technologies" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Technologies</a>
+      <a href="/projects" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Projects</a>
+      <a href="/contact" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION WITH COMPACT CENTER LOGO -->
+  <section class="py-8 lg:py-12 bg-white flex-grow">
+    <div class="max-w-7xl mx-auto px-6 w-full space-y-12">
+
+      <!-- Center Container with Reduced Logo Dimensions -->
+      <div class="relative rounded-3xl p-6 sm:p-10 border border-sky-200 shadow-xl flex flex-col items-center justify-center text-center animate-fade-in space-y-5 overflow-hidden bg-gradient-to-br from-sky-50 via-white to-blue-50">
+        <div class="absolute inset-0 z-0 opacity-20 bg-[radial-gradient(#0284c7_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="absolute -right-16 -top-16 w-80 h-80 bg-sky-200/50 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -left-16 -bottom-16 w-80 h-80 bg-indigo-200/50 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 space-y-4 flex flex-col items-center">
+          <span class="px-4 py-1.5 rounded-full bg-sky-600/10 text-sky-700 font-extrabold text-xs uppercase tracking-widest border border-sky-200 shadow-sm backdrop-blur-sm">
+            Global Industrial Engineering & AI Excellence
+          </span>
+
+          <!-- Center Logo -->
+          <img src="/assets/images/cklogo.png" alt="AXENTRON INDUSTRIES" onerror="this.onerror=null; this.src='/assets/images/ax.png';" class="h-24 sm:h-32 w-auto max-w-xl object-contain mx-auto drop-shadow-md hover:scale-105 transition-transform duration-300">
+
+          <p class="text-xs sm:text-sm font-bold text-slate-700 max-w-xl">
+            Advanced Automation Systems, Robotics, Edge AI Computer Vision & Smart Manufacturing Solutions.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-12 items-center pt-2">
+        <!-- Left Column: Intro -->
+        <div class="lg:col-span-7 space-y-6 animate-fade-in">
+          <h1 class="text-4xl sm:text-6xl font-black tracking-tight text-slate-900 leading-tight">
+            Engineering the <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-blue-600 to-indigo-600">Future of Industry</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 font-medium leading-relaxed max-w-2xl">
+            We specialize in Industrial Automation, IT Services, Mechanical Automation, and Robotics. We develop innovative automation solutions, robotic systems, mechanical designs, and technology-driven services for industrial applications.
+          </p>
+
+          <p class="text-sm text-slate-600 leading-relaxed max-w-2xl">
+            Our key areas include industrial automation systems, mechanical automation, robotics, 3D CAD design, software/IT services, AI/ML, Deep Learning, Edge AI, Robots, IoT, and smart automation technologies.
+          </p>
+
+          <div class="flex flex-wrap gap-4 pt-4">
+            <a href="/services" class="px-7 py-3.5 bg-gradient-to-r from-blue-700 to-indigo-600 hover:from-blue-800 hover:to-indigo-700 text-white font-bold text-sm rounded-xl shadow-lg shadow-sky-500/25 flex items-center gap-2 hover:-translate-y-0.5 transition-all">
+              Explore Services <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="/about" class="px-7 py-3.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm rounded-xl transition-all border border-slate-200">
+              About Our Company
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Industrial Feature Card -->
+        <div class="lg:col-span-5 animate-fade-in">
+          <div onclick="window.location.href='/projects'" class="cursor-pointer rounded-3xl bg-slate-900 border border-slate-800 overflow-hidden shadow-2xl hover:shadow-sky-500/10 transition-all duration-300 group relative">
+            <div class="h-80 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Industrial Automation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+            </div>
+            <div class="p-6 relative z-10 flex items-center justify-between bg-slate-900 border-t border-slate-800">
+              <div>
+                <h3 class="text-lg font-extrabold text-white group-hover:text-sky-400 transition-colors">Industrial Automation & Robotics</h3>
+                <p class="text-xs text-slate-600 font-semibold mt-1">Smart Manufacturing & Precision Control</p>
+              </div>
+              <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-md group-hover:translate-x-1 transition-transform">
+                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ABOUT US PREVIEW SECTION -->
+      <div class="pt-16 border-t border-slate-200">
+        <div class="relative bg-slate-950 rounded-3xl p-8 sm:p-12 text-white shadow-2xl overflow-hidden border border-slate-800 grid lg:grid-cols-12 gap-8 items-center">
+          <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1600&q=80" alt="Company Overview Background" class="w-full h-full object-cover opacity-25">
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-indigo-950/80"></div>
+          </div>
+
+          <div class="lg:col-span-8 space-y-4 relative z-10">
+            <span class="text-sky-400 font-bold text-xs uppercase tracking-widest bg-sky-950/80 px-3.5 py-1.5 rounded-full border border-sky-800 shadow-sm inline-block">
+              Company Overview
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-black text-white tracking-tight drop-shadow-sm">About Axentron Industries</h2>
+            <p class="text-slate-200 text-sm sm:text-base leading-relaxed font-medium">
+              Headquartered in Madurai, Tamil Nadu with active operations in Dover, Delaware, Axentron Industries is a global leader in next-generation industrial engineering, computer vision safety automation, and robust IoT deployments. We bridge the gap between heavy hardware machinery and advanced artificial intelligence.
+            </p>
+          </div>
+
+          <div class="lg:col-span-4 flex lg:justify-end relative z-10">
+            <a href="/about" class="inline-flex items-center gap-3 px-8 py-4 bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm rounded-2xl shadow-xl transition-all hover:translate-x-1">
+              <span>Explore About Us</span> <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- IMPACT BY NUMBERS SECTION -->
+      <div class="pt-12">
+        <div class="flex items-center justify-center gap-4 mb-10">
+          <span class="h-px w-12 sm:w-20 bg-gradient-to-r from-transparent to-rose-300"></span>
+          <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-rose-600">Impact By Numbers</span>
+          <span class="h-px w-12 sm:w-20 bg-gradient-to-l from-transparent to-rose-300"></span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <!-- Card 1: Products (Highlighted) -->
+          <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-rose-50/70 via-white to-white border border-rose-200 border-b-2 border-b-rose-500 p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="absolute -right-8 -top-8 w-28 h-28 rounded-full bg-white-100/70 pointer-events-none"></div>
+            <div class="relative z-10 space-y-5">
+              <div class="w-11 h-11 rounded-full bg-white border border-white-200 text-rose-600 flex items-center justify-center">
+                <i data-lucide="box" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-4xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-rose-800 to-rose-500">
+                  100<span class="text-2xl font-bold text-rose-500">+</span>
+                </div>
+                <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Products</h3>
+                <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                  Enterprise AI products deployed in production
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: MVPs -->
+          <div class="rounded-3xl bg-white border border-slate-200/80 p-6 shadow-sm hover:border-rose-300 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="space-y-5">
+              <div class="w-11 h-11 rounded-full bg-slate-50 border border-slate-200 text-slate-700 flex items-center justify-center">
+                <i data-lucide="bar-chart-2" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-4xl font-black tracking-tight text-slate-950">
+                  50<span class="text-2xl font-bold text-slate-600">+</span>
+                </div>
+                <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">MVPs</h3>
+                <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                  Rapid prototypes validated with enterprise clients
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Countries -->
+          <div class="rounded-3xl bg-white border border-slate-200/80 p-6 shadow-sm hover:border-rose-300 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="space-y-5">
+              <div class="w-11 h-11 rounded-full bg-slate-50 border border-slate-200 text-slate-700 flex items-center justify-center">
+                <i data-lucide="globe" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-4xl font-black tracking-tight text-slate-950">
+                  7<span class="text-2xl font-bold text-slate-600">+</span>
+                </div>
+                <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Countries</h3>
+                <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                  Global presence across continents
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Members -->
+          <div class="rounded-3xl bg-white border border-slate-200/80 p-6 shadow-sm hover:border-rose-300 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="space-y-5">
+              <div class="w-11 h-11 rounded-full bg-slate-50 border border-slate-200 text-slate-700 flex items-center justify-center">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-4xl font-black tracking-tight text-slate-950">
+                  200<span class="text-2xl font-bold text-slate-600">+</span>
+                </div>
+                <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Members</h3>
+                <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                  Engineers, researchers, and industry specialists
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Workshops -->
+          <div class="rounded-3xl bg-white border border-slate-200/80 p-6 shadow-sm hover:border-rose-300 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <div class="space-y-5">
+              <div class="w-11 h-11 rounded-full bg-slate-50 border border-slate-200 text-slate-700 flex items-center justify-center">
+                <i data-lucide="activity" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-4xl font-black tracking-tight text-slate-950">
+                  300<span class="text-2xl font-bold text-slate-600">+</span>
+                </div>
+                <h3 class="text-sm font-extrabold text-slate-900 mt-1.5">Workshops</h3>
+                <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                  Corporate training and upskilling programs
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CLIENTS & PARTNERS SECTION -->
+      <div class="pt-10 pb-4">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <div class="flex items-center justify-center gap-4 mb-2">
+            <span class="h-px w-10 sm:w-16 bg-gradient-to-r from-transparent to-sky-300"></span>
+            <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-sky-600">Trusted Ecosystem</span>
+            <span class="h-px w-10 sm:w-16 bg-gradient-to-l from-transparent to-sky-300"></span>
+          </div>
+          <h2 class="text-3xl font-black text-slate-900">Clients &amp; Partners</h2>
+          <p class="text-slate-500 text-sm mt-2">
+            Collaborating with leading institutions, government initiatives, and technology enterprises.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5">
+          <div class="group bg-white border border-slate-200/90 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:border-sky-400 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <div class="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+              <img src="/assets/images/startupindia.png" alt="Startup India" class="h-full w-full object-contain">
+            </div>
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-sky-700 transition-colors">Startup India</span>
+          </div>
+
+        <div class="group bg-white border border-slate-200/90 border-t-4 border-t-sky-600 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <img src="/assets/images/annauniversity.png" alt="Anna University" class="h-12 w-auto object-contain mb-3 group-hover:scale-105 transition-transform">
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-sky-700 transition-colors">Anna University</span>
+          </div>
+
+          <div class="group bg-white border border-slate-200/90 border-t-4 border-t-indigo-600 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <img src="/assets/images/editn.png" alt="Tamil Nadu EDII-TN" class="h-12 w-auto object-contain mb-3 group-hover:scale-105 transition-transform">
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-indigo-700 transition-colors">Tamil Nadu EDII-TN</span>
+          </div>
+
+          <div class="group bg-white border border-slate-200/90 border-t-4 border-t-blue-700 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <img src="/assets/images/fxec.png" alt="Francis Xavier FXEC" class="h-12 w-auto object-contain mb-3 group-hover:scale-105 transition-transform">
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-blue-700 transition-colors">Francis Xavier FXEC</span>
+          </div>
+
+          <div class="group bg-white border border-slate-200/90 border-t-4 border-t-slate-800 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <img src="/assets/images/titan.png" alt="Titan" class="h-12 w-auto object-contain mb-3 group-hover:scale-105 transition-transform">
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-slate-950 transition-colors">Titan</span>
+          </div>
+
+          <div class="group bg-white border border-slate-200/90 border-t-4 border-t-amber-500 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <img src="/assets/images/indianoil.png" alt="Indian Oil" class="h-12 w-auto object-contain mb-3 group-hover:scale-105 transition-transform">
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-amber-600 transition-colors">Indian Oil</span>
+          </div>
+
+          <div class="group bg-white border border-slate-200/90 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:border-sky-400 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <img src="/assets/images/nvidia.png" alt="NVIDIA" class="h-12 w-auto object-contain mb-3 group-hover:scale-105 transition-transform">
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-sky-700 transition-colors">NVIDIA</span>
+          </div>
+          
+          <div class="group bg-white border border-slate-200/90 border-t-4 border-t-cyan-500 rounded-2xl px-5 py-6 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+            <img src="/assets/images/aws.png" alt="AWS" class="h-12 w-auto object-contain mb-3 group-hover:scale-105 transition-transform">
+            <span class="text-sm font-extrabold text-slate-800 group-hover:text-cyan-600 transition-colors">AWS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MIDDLE INFRASTRUCTURE SECTION: FULL-STACK, CYBERSECURITY, SERVER DEPLOYMENTS & GPU -->
+      <div class="pt-12">
+        <div class="rounded-3xl bg-slate-900 text-black p-8 sm:p-10 border border-slate-800 shadow-xl space-y-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-800 pb-6">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-sky-400">Digital & Compute Backbone</span>
+              <h2 class="text-2xl sm:text-3xl font-black mt-1 text-black">Full-Stack, Security, Cloud & GPU Systems</h2>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-500 max-w-md">
+              Click any card to view deployment visuals, architecture specs, and technical capabilities.
+            </p>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <!-- Full-Stack -->
+            <div onclick="openInfraModal('fullstack')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openInfraModal('fullstack')" class="cursor-pointer bg-slate-950/80 border border-slate-800 rounded-2xl p-5 hover:border-sky-500/70 hover:-translate-y-1 transition-all duration-300 group">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center mb-4">
+                <i data-lucide="layers" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-extrabold text-base text-black group-hover:text-sky-400 transition-colors">Full-Stack Architecture</h3>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                End-to-end web portals, REST/GraphQL APIs, role-based dashboards, and relational/NoSQL data pipelines.
+              </p>
+              <div class="mt-4 flex items-center gap-1 text-xs font-bold text-sky-400">
+                <span>View Details</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </div>
+            </div>
+
+            <!-- Cybersecurity -->
+            <div onclick="openInfraModal('cybersecurity')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openInfraModal('cybersecurity')" class="cursor-pointer bg-slate-950/80 border border-slate-800 rounded-2xl p-5 hover:border-emerald-500/70 hover:-translate-y-1 transition-all duration-300 group">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-extrabold text-base text-black group-hover:text-emerald-400 transition-colors">Cybersecurity & OT Defense</h3>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                Zero-trust access control, TLS hardening, vulnerability auditing, and network segmentation for IT/OT systems.
+              </p>
+              <div class="mt-4 flex items-center gap-1 text-xs font-bold text-emerald-400">
+                <span>View Details</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </div>
+            </div>
+
+            <!-- Server Deployments -->
+            <div onclick="openInfraModal('servers')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openInfraModal('servers')" class="cursor-pointer bg-slate-950/80 border border-slate-800 rounded-2xl p-5 hover:border-indigo-500/70 hover:-translate-y-1 transition-all duration-300 group">
+              <div class="w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-4">
+                <i data-lucide="server" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-extrabold text-base text-black group-hover:text-indigo-400 transition-colors">Server Deployments</h3>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                Containerized CI/CD pipelines, reverse proxies, automated backups, and 24/7 uptime monitoring across cloud or on-prem.
+              </p>
+              <div class="mt-4 flex items-center gap-1 text-xs font-bold text-indigo-400">
+                <span>View Details</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </div>
+            </div>
+
+            <!-- GPU Compute -->
+            <div onclick="openInfraModal('gpu')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ')openInfraModal('gpu')" class="cursor-pointer bg-slate-950/80 border border-slate-800 rounded-2xl p-5 hover:border-amber-500/70 hover:-translate-y-1 transition-all duration-300 group">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
+                <i data-lucide="cpu" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-extrabold text-base text-black group-hover:text-amber-400 transition-colors">GPU Clusters & Edge AI</h3>
+              <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                High-throughput model training, TensorRT/ONNX quantization, and low-latency vision inference on server & edge GPUs.
+              </p>
+              <div class="mt-4 flex items-center gap-1 text-xs font-bold text-amber-400">
+                <span>View Details</span> <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CORE SERVICES PREVIEW SECTION -->
+      <div class="pt-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <h2 class="text-3xl font-black text-slate-900">Our Professional Services</h2>
+          <p class="text-slate-600 text-sm mt-2">Explore our specialized engineering capabilities designed to scale industrial operations.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Service Card 1 -->
+          <div onclick="window.location.href='/services'" class="cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-md hover:shadow-xl hover:border-sky-500 hover:-translate-y-1 transition-all duration-300 group flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center mb-4 group-hover:bg-sky-600 group-hover:text-white transition-colors">
+                <i data-lucide="cpu" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-sky-600 transition-colors">Industrial Automation</h3>
+              <p class="text-slate-600 text-xs leading-relaxed mt-2">Custom PLC control systems, automated manufacturing lines, and robotic process integration.</p>
+            </div>
+            <div class="mt-6 flex items-center gap-1 text-xs font-bold text-sky-600">
+              <span>View All Services</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div onclick="window.location.href='/services'" class="cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-md hover:shadow-xl hover:border-indigo-500 hover:-translate-y-1 transition-all duration-300 group flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center mb-4 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                <i data-lucide="brain" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-indigo-600 transition-colors">AI & Machine Vision</h3>
+              <p class="text-slate-600 text-xs leading-relaxed mt-2">YOLOv8/v11 safety gear detection and real-time defect inspection running on Edge AI.</p>
+            </div>
+            <div class="mt-6 flex items-center gap-1 text-xs font-bold text-indigo-600">
+              <span>View All Services</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div onclick="window.location.href='/services'" class="cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-md hover:shadow-xl hover:border-emerald-500 hover:-translate-y-1 transition-all duration-300 group flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
+                <i data-lucide="bot" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-emerald-600 transition-colors">Robotics Engineering</h3>
+              <p class="text-slate-600 text-xs leading-relaxed mt-2">Autonomous mobile rovers, L298N actuator calibration, and LiDAR navigation systems.</p>
+            </div>
+            <div class="mt-6 flex items-center gap-1 text-xs font-bold text-emerald-600">
+              <span>View All Services</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div onclick="window.location.href='/services'" class="cursor-pointer bg-white rounded-2xl p-6 border border-slate-200/80 shadow-md hover:shadow-xl hover:border-amber-500 hover:-translate-y-1 transition-all duration-300 group flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center mb-4 group-hover:bg-amber-600 group-hover:text-white transition-colors">
+                <i data-lucide="code" class="w-6 h-6"></i>
+              </div>
+              <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-amber-600 transition-colors">Software & IT Services</h3>
+              <p class="text-slate-600 text-xs leading-relaxed mt-2">Scalable backend Spring Boot & Node.js REST APIs, cloud databases, and web portals.</p>
+            </div>
+            <div class="mt-6 flex items-center gap-1 text-xs font-bold text-amber-600">
+              <span>View All Services</span> <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL FOOTER WITH CONTACT US HEADER -->
+  <footer class="mt-auto bg-slate-950 text-slate-200 py-12 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+
+      <!-- Brand & Info with esimg.png & Contact Us Header -->
+      <div class="md:col-span-4 space-y-4">
+        <div class="flex items-center gap-3">
+          <img src="/assets/images/esimg.png" class="w-44 md:w-56 h-auto" alt="AXENTRON INDUSTRIES">
+        </div>
+        <p class="text-slate-300 text-xs leading-relaxed">
+          Pioneering Next-Gen Industrial Engineering, Edge AI Computer Vision, Autonomous Robotic Systems, and Smart IoT Automations globally.
+        </p>
+
+        <div class="pt-3 space-y-2">
+          <h4 class="font-bold text-sky-400 text-xs uppercase tracking-widest">Contact Us</h4>
+          <div class="space-y-1.5 text-xs">
+            <p class="text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-sky-400"></i> Axentronindustries@gmail.com</p>
+            <p class="text-white font-bold flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i> +91 8148191701</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poland Office -->
+      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
+        <div class="flex items-center gap-3">
+          <svg class="w-7 h-5 rounded shadow-sm object-cover border border-slate-200" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" aria-label="Poland flag">
+            <rect width="640" height="240" fill="#ffffff" />
+            <rect y="240" width="640" height="240" fill="#dc143c" />
+          </svg>
+          <h4 class="font-bold text-black text-base">Poland headquarters</h4>
+        </div>
+        <div class="font-bold text-xs leading-relaxed space-y-1">
+          <strong class="block text-sky-400">Jana Kasprowicza 12/58</strong>
+          <strong class="block text-black">01-871 Warszawa, Poland</strong>
+          <strong class="block text-red-400">+48 793 916 894</strong>
+        </div>
+      </div>
+
+      <!-- India Office -->
+      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
+        <div class="flex items-center gap-3">
+          <svg class="w-7 h-5 rounded shadow-sm object-cover" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg">
+            <rect fill="#f93" width="900" height="200"/>
+            <rect fill="#fff" y="200" width="900" height="200"/>
+            <rect fill="#128807" y="400" width="900" height="200"/>
+            <g transform="translate(450,300)">
+              <circle r="92.5" fill="#000088"/>
+              <circle r="88" fill="#fff"/>
+              <circle r="11.5" fill="#000088"/>
+              <g><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(15)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(30)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(45)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(60)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(75)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(90)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(105)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(120)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(135)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(150)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(165)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+            </g>
+          </svg>
+          <h4 class="font-bold text-black text-base">India</h4>
+        </div>
+        <div class="font-bold text-xs leading-relaxed space-y-1">
+          <strong class="block text-sky-400">1st Floor, No 10 Subramaniapuram 4th Street</strong>
+          <strong class="block text-black">MADURAI, TAMIL NADU 625011</strong>
+          <strong class="block text-red-400">8148191701</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-slate-800 text-center text-xs text-slate-500">
+      <p>© 2026 AXENTRON INDUSTRIES. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- INFRASTRUCTURE DETAIL MODAL -->
+  <div id="infraModal" class="hidden fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200 animate-fade-in">
+      <!-- Image Header -->
+      <div class="relative h-56 sm:h-64 bg-slate-900">
+        <img id="modalImg" src="" alt="" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+        <button type="button" onclick="closeInfraModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-900 flex items-center justify-center shadow-lg transition-all">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <div class="absolute bottom-4 left-6 right-6 text-white">
+          <span id="modalBadge" class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-sky-600 mb-2"></span>
+          <h3 id="modalTitle" class="text-2xl font-black"></h3>
+        </div>
+      </div>
+
+      <!-- Details Body -->
+      <div class="p-6 sm:p-8 space-y-5">
+        <p id="modalDesc" class="text-sm text-slate-600 leading-relaxed"></p>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-900 mb-3">Key Capabilities &amp; Stack</h4>
+          <ul id="modalList" class="grid sm:grid-cols-2 gap-2.5 text-xs font-semibold text-slate-700"></ul>
+        </div>
+        <div class="pt-4 border-t border-slate-100 flex items-center justify-end gap-3">
+          <button type="button" onclick="closeInfraModal()" class="px-5 py-2.5 text-xs font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 rounded-xl transition-all">
+            Close
+          </button>
+          <a href="/contact" class="px-5 py-2.5 text-xs font-bold text-white bg-blue-700 hover:bg-blue-800 rounded-xl shadow-md transition-all">
+            Request Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+  <script>
+    lucide.createIcons();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // Infrastructure modal data & handlers
+    const infraData = {
+      fullstack: {
+        badge: 'Full-Stack Engineering',
+        badgeClass: 'bg-sky-600',
+        title: 'Full-Stack Architecture',
+        image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
+        desc: 'We architect scalable industrial web platforms, real-time telemetry dashboards, and enterprise backend APIs tailored for high-throughput automation workflows.',
+        points: [
+          'React, Tailwind CSS & Responsive UI',
+          'Node.js, Express & Spring Boot APIs',
+          'MongoDB & MySQL Database Pipelines',
+          'Role-Based Access & Live WebSockets'
+        ]
+      },
+      cybersecurity: {
+        badge: 'Security & Defense',
+        badgeClass: 'bg-emerald-600',
+        title: 'Cybersecurity & OT Defense',
+        image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Protect factory floors, IoT gateways, and cloud dashboards with zero-trust authentication, encrypted data channels, and proactive vulnerability auditing.',
+        points: [
+          'Zero-Trust IAM & JWT Authentication',
+          'End-to-End TLS/SSL Hardening',
+          'IT/OT Network Segmentation',
+          'API Rate Limiting & Audit Logging'
+        ]
+      },
+      servers: {
+        badge: 'Cloud & DevOps',
+        badgeClass: 'bg-indigo-600',
+        title: 'Server Deployments',
+        image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Reliable production hosting across cloud VPS, bare-metal, and on-premise enterprise servers with automated CI/CD pipelines and continuous health monitoring.',
+        points: [
+          'Docker Containers & Reverse Proxies',
+          'Automated CI/CD Deployment Pipelines',
+          'Scheduled Backups & Failover Recovery',
+          '24/7 Uptime & Latency Monitoring'
+        ]
+      },
+      gpu: {
+        badge: 'AI Compute',
+        badgeClass: 'bg-amber-600',
+        title: 'GPU Clusters & Edge AI',
+        image: 'https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=80',
+        desc: 'Dedicated compute infrastructure for training computer vision models and executing real-time, low-latency inference on NVIDIA server GPUs and edge devices.',
+        points: [
+          'YOLOv8/v11 Training & Fine-Tuning',
+          'NVIDIA TensorRT & ONNX Optimization',
+          'Edge Deployment on Jetson Orin Nano',
+          'Multi-Camera Real-Time PPE & Defect AI'
+        ]
+      }
+    };
+
+    const infraModal = document.getElementById('infraModal');
+
+    function openInfraModal(key) {
+      const data = infraData[key];
+      if (!data || !infraModal) return;
+
+      const badge = document.getElementById('modalBadge');
+      badge.textContent = data.badge;
+      badge.className = `inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-white mb-2 ${data.badgeClass}`;
+
+      document.getElementById('modalTitle').textContent = data.title;
+
+      const img = document.getElementById('modalImg');
+      img.src = data.image;
+      img.alt = data.title;
+
+      document.getElementById('modalDesc').textContent = data.desc;
+
+      const list = document.getElementById('modalList');
+      list.innerHTML = data.points
+        .map(p => `<li class="flex items-center gap-2 bg-slate-50 border border-slate-200 px-3 py-2 rounded-xl"><i data-lucide="check-circle-2" class="w-4 h-4 text-sky-600 shrink-0"></i><span>${p}</span></li>`)
+        .join('');
+
+      infraModal.classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeInfraModal() {
+      if (infraModal) infraModal.classList.add('hidden');
+    }
+
+    if (infraModal) {
+      infraModal.addEventListener('click', (e) => {
+        if (e.target === infraModal) closeInfraModal();
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && infraModal && !infraModal.classList.contains('hidden')) {
+        closeInfraModal();
+      }
+    });
+  </script>
+</body>
+</html>

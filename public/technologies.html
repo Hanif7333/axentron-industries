@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cutting-Edge Engineering Stack | AXENTRON INDUSTRIES</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+  <!-- TOP UTILITY BAR -->
+
+  <!-- HEADER WITH CKLOGO.PNG -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/85 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-2.5 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3 group select-none">
+        <div class="relative flex items-center gap-3">
+          <img src="/assets/images/cklogo.png" alt="AXENTRON INDUSTRIES" onerror="this.onerror=null; this.src='/assets/images/ax.png';" class="h-10 sm:h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="/" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Home</a>
+        <a href="/about" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">About Us</a>
+        <a href="/services" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Services</a>
+        <a href="/technologies" class="py-1 border-b-2 border-sky-600 text-sky-600 font-bold transition-all">Technologies</a>
+        <a href="/projects" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Projects</a>
+        <a href="/contact" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Contact</a>
+      </nav>
+
+      <a href="/contact" class="hidden sm:inline-flex px-6 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-blue-700 to-indigo-600 hover:from-blue-800 hover:to-indigo-700 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300">
+        Get in Touch
+      </a>
+      
+      <button id="menuBtn" class="md:hidden p-2 text-slate-700 hover:text-sky-600 transition-colors">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 animate-fade-in shadow-lg">
+      <a href="/" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Home</a>
+      <a href="/about" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">About Us</a>
+      <a href="/services" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Services</a>
+      <a href="/technologies" class="block font-bold text-sky-600 py-1">Technologies</a>
+      <a href="/projects" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Projects</a>
+      <a href="/contact" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Contact</a>
+    </div>
+  </header>
+
+  <!-- BANNER SECTION -->
+  <section class="relative py-16 border-b border-slate-800 overflow-hidden bg-slate-900 text-white">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80" alt="Technologies Banner" class="w-full h-full object-cover object-center opacity-30 filter brightness-110">
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-900/60 to-slate-950/90"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center animate-fade-in">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/20 border border-sky-400/30 text-sky-300 font-bold text-xs uppercase tracking-wider backdrop-blur-md shadow-lg mb-3">
+        <i data-lucide="cpu" class="w-4 h-4 text-sky-400"></i>
+        HARDWARE & SOFTWARE STACK
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight mt-1 mb-3 text-white drop-shadow-md">
+        Cutting-Edge <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300">Engineering Technologies</span>
+      </h1>
+      <p class="text-sm sm:text-base text-slate-100 font-medium max-w-2xl mx-auto leading-relaxed drop-shadow">
+        Explore our comprehensive hardware accelerators, embedded microcontroller boards, deep neural network vision frameworks, and full-stack enterprise web architectures. Click any image to view detailed specifications.
+      </p>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGIES SECTION (NO CONTAINER, LEFT IMAGE, RIGHT PARAGRAPH) -->
+  <section class="py-16 bg-white flex-grow">
+    <div class="max-w-6xl mx-auto px-6 space-y-16">
+
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3">
+        <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+          Core Technology Stack & Architecture
+        </h2>
+        <div class="w-20 h-1.5 bg-sky-500 mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Technologies List -->
+      <div class="space-y-16">
+
+        <!-- Tech 1: Edge Computing -->
+        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+          <div onclick="openTechModal('edge')" class="w-full md:w-2/5 shrink-0 rounded-2xl overflow-hidden h-64 sm:h-72 bg-slate-100 shadow-md cursor-pointer group relative">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="NVIDIA Jetson Edge AI" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent flex items-end p-4">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="cpu" class="w-4 h-4 text-sky-400"></i> Click to View Specs & Images</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-sky-700 text-[11px] font-bold uppercase tracking-wider">Edge Hardware Computing</span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">NVIDIA Jetson Edge AI Platform</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              We leverage high-performance NVIDIA Jetson Orin Nano Developer Kits running optimized Ubuntu OS environments. Paired with Waveshare 7-inch HDMI LCD touch displays, OpenCV frame buffer parsing, and interactive Streamlit web interfaces, our edge computing units execute real-time local camera vision inference with under 15ms latency. This robust architecture completely eliminates cloud dependency for critical industrial safety inspections, ensuring low-power, high-reliability operation directly on factory shop floors.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-3 py-1 rounded-md bg-sky-50 text-sky-700 text-xs font-bold border border-sky-200">Orin Nano</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">OpenCV</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">Streamlit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech 2: IoT Hardware -->
+        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+          <div onclick="openTechModal('iot')" class="w-full md:w-2/5 shrink-0 rounded-2xl overflow-hidden h-64 sm:h-72 bg-slate-100 shadow-md cursor-pointer group relative">
+            <img src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=800&q=80" alt="ESP32 & Embedded IoT" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent flex items-end p-4">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="wifi" class="w-4 h-4 text-indigo-400"></i> Click to View Specs & Images</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-[11px] font-bold uppercase tracking-wider">Microcontrollers & Sensors</span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">ESP32 & Embedded IoT Hardware</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Our embedded systems engineering utilizes ESP32 Wi-Fi microcontrollers programmed via Arduino IDE C++ firmware. We integrate L298N dual H-bridge motor driver circuits, 230V AC optocoupler isolated relay modules, PIR motion detectors, DHT11 environmental sensors, and Benewake ToF LiDAR ranging modules. These interconnected systems enable precise sensor data logging onto MicroSD cards and seamless wireless remote switching for advanced industrial and home automation applications.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-3 py-1 rounded-md bg-indigo-50 text-indigo-700 text-xs font-bold border border-indigo-200">ESP32</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">Arduino IDE</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">Sensors</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech 3: Neural AI -->
+        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+          <div onclick="openTechModal('neural')" class="w-full md:w-2/5 shrink-0 rounded-2xl overflow-hidden h-64 sm:h-72 bg-slate-100 shadow-md cursor-pointer group relative">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="YOLOv8 & YOLOv11 Vision" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent flex items-end p-4">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="eye" class="w-4 h-4 text-emerald-400"></i> Click to View Specs & Images</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-bold uppercase tracking-wider">AI Models & Computer Vision</span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">YOLOv8 & YOLOv11 Vision AI</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              We specialize in custom PyTorch deep neural network training for industrial safety compliance. Our pipeline includes automated dataset preprocessing, MD5 hash deduplication, polygon-to-bounding-box conversion, and class re-indexing. Our trained YOLOv8 and YOLOv11 models accurately classify Personal Protective Equipment such as hardhats, safety gloves, protective footwear, and high-visibility vests alongside non-compliance safety hazards with high precision in real-time video feeds.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-3 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200">YOLOv8</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">YOLOv11</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">PyTorch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech 4: Full-Stack IT -->
+        <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+          <div onclick="openTechModal('fullstack')" class="w-full md:w-2/5 shrink-0 rounded-2xl overflow-hidden h-64 sm:h-72 bg-slate-100 shadow-md cursor-pointer group relative">
+            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=800&q=80" alt="Enterprise Web & APIs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 to-transparent flex items-end p-4">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="layers" class="w-4 h-4 text-amber-400"></i> Click to View Specs & Images</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-[11px] font-bold uppercase tracking-wider">Full-Stack Software Architecture</span>
+            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900">Enterprise Web & REST APIs</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Our full-stack engineering team develops scalable backend services powered by Node.js Express and Java Spring Boot REST API controllers, rigorously tested using Postman. On the client side, we build responsive Single Page Applications using React and Tailwind CSS styling. All enterprise platforms connect securely to robust MongoDB NoSQL and MySQL relational databases for seamless live telemetry data management, secure authentication, and high-concurrency client interactions.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-3 py-1 rounded-md bg-amber-50 text-amber-800 text-xs font-bold border border-amber-200">Express.js</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">Spring Boot</span>
+              <span class="px-3 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-bold">MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DYNAMIC MODAL POPUP FOR DETAILS AND IMAGES -->
+  <div id="techModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md hidden items-center justify-center p-4 transition-all duration-300">
+    <div class="bg-white rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative animate-fade-in overflow-hidden max-h-[90vh] overflow-y-auto">
+      
+      <!-- Close Button -->
+      <button onclick="closeTechModal()" class="absolute top-5 right-5 p-2 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors z-10">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Dynamic Content Body -->
+      <div id="techModalContent"></div>
+
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL FOOTER WITH ESIMG.PNG -->
+  <footer class="mt-auto bg-slate-950 text-slate-200 py-12 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+      
+      <!-- Brand & Info with esimg.png -->
+      <div class="md:col-span-4 space-y-4">
+        <div class="flex items-center gap-3">
+          <img src="/assets/images/esimg.png" class="w-44 md:w-56 h-auto" alt="">
+        </div>
+        <p class="text-slate-300 text-xs leading-relaxed">
+          Pioneering Next-Gen Industrial Engineering, Edge AI Computer Vision, Autonomous Robotic Systems, and Smart IoT Automations globally.
+        </p>
+        
+        <!-- Contact Us Header & Info -->
+        <div class="pt-3 space-y-2">
+          <h4 class="font-bold text-xs uppercase tracking-widest text-sky-400">Contact Us</h4>
+          <div class="space-y-1.5 text-xs">
+            <p class="text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-sky-400"></i> Axentronindustries@gmail.com</p>
+            <p class="text-white font-bold flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i> +91 8148191701</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poland Office (Warszawa) -->
+      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
+        <div class="flex items-center gap-3">
+          <svg class="w-7 h-5 rounded shadow-sm object-cover border border-slate-200" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" aria-label="Poland flag">
+            <rect width="640" height="240" fill="#ffffff" />
+            <rect y="240" width="640" height="240" fill="#dc143c" />
+          </svg>
+          <h4 class="font-bold text-black text-base">Poland headquarters</h4>
+        </div>
+        <div class="font-bold text-xs leading-relaxed space-y-1">
+          <strong class="block text-sky-400">Jana Kasprowicza 12/58</strong>
+          <strong class="block text-black">01-871 Warszawa, Poland</strong>
+          <strong class="block text-red-400">+48 793 916 894</strong>
+        </div>
+      </div>
+
+      <!-- India Office (Madurai) -->
+      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
+        <div class="flex items-center gap-3">
+          <svg class="w-7 h-5 rounded shadow-sm object-cover" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg">
+            <rect fill="#f93" width="900" height="200"/>
+            <rect fill="#fff" y="200" width="900" height="200"/>
+            <rect fill="#128807" y="400" width="900" height="200"/>
+            <g transform="translate(450,300)">
+              <circle r="92.5" fill="#000088"/>
+              <circle r="88" fill="#fff"/>
+              <circle r="11.5" fill="#000088"/>
+              <g><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(15)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(30)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(45)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(60)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(75)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(90)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(105)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(120)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(135)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(150)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(165)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+            </g>
+          </svg>
+          <h4 class="font-bold text-black text-base">India</h4>
+        </div>
+        <div class="font-bold text-xs leading-relaxed space-y-1">
+          <strong class="block text-sky-400">1st Floor, No 10 Subramaniapuram 4th Street</strong>
+          <strong class="block text-black">MADURAI,TAMIL NADU 625011</strong>
+          <strong class="block text-red-400">8148191701</strong>
+        </div>
+      </div>
+
+    </div> <!-- closes grid grid-cols-1 md:grid-cols-12 -->
+
+    <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-slate-800 text-center text-xs text-slate-400">
+      <p>© 2026 AXENTRON INDUSTRIES. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    lucide.createIcons();
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    const techDetails = {
+      edge: {
+        title: 'NVIDIA Jetson Edge AI Platform',
+        tag: 'Edge Hardware Computing',
+        image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Local GPU-accelerated inference on Jetson Orin Nano with sub-15ms latency for factory safety and vision pipelines.',
+        specs: ['Ubuntu Linux + CUDA/TensorRT', 'Waveshare 7" HDMI Touch Display', 'OpenCV Frame Buffer Parsing', 'Streamlit Local Operator UI']
+      },
+      iot: {
+        title: 'ESP32 & Embedded IoT Hardware',
+        tag: 'Microcontrollers & Sensors',
+        image: 'https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Firmware-driven motor control, optocoupler relay switching, LiDAR ranging, and telemetry logging.',
+        specs: ['ESP32 Wi-Fi / BLE Firmware', 'L298N Dual H-Bridge Drivers', '230V AC Optocoupler Relays', 'PIR, DHT11 & ToF LiDAR']
+      },
+      neural: {
+        title: 'YOLOv8 & YOLOv11 Vision AI',
+        tag: 'AI Models & Computer Vision',
+        image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Custom PyTorch PPE and hazard detection models backed by deduplicated, re-indexed training datasets.',
+        specs: ['PyTorch Ultralytics Training', 'MD5 Deduplication & QA', 'Helmet, Gloves, Shoes & Apron', 'FP16 / ONNX Edge Export']
+      },
+      fullstack: {
+        title: 'Enterprise Web & REST APIs',
+        tag: 'Full-Stack Software Architecture',
+        image: 'https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1000&q=80',
+        summary: 'Scalable portals and backend APIs integrating MongoDB and MySQL for live monitoring and workflows.',
+        specs: ['React + Tailwind CSS UI', 'Node.js Express & Spring Boot', 'MongoDB & MySQL Pipelines', 'Postman API Verification']
+      }
+    };
+
+    const techModal = document.getElementById('techModal');
+    const techModalContent = document.getElementById('techModalContent');
+
+    function openTechModal(key) {
+      const item = techDetails[key];
+      if (!item || !techModal || !techModalContent) return;
+      techModalContent.innerHTML = `
+        <div class="space-y-5">
+          <div class="rounded-2xl overflow-hidden h-56 sm:h-64 bg-slate-100">
+            <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-sky-700 text-xs font-bold uppercase tracking-wider">${item.tag}</span>
+            <h3 class="text-2xl font-black text-slate-900 mt-2">${item.title}</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">${item.summary}</p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-2.5 text-xs font-semibold text-slate-700">
+            ${item.specs.map(s => `<div class="bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-sky-600 shrink-0"></i><span>${s}</span></div>`).join('')}
+          </div>
+        </div>
+      `;
+      techModal.classList.remove('hidden');
+      techModal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeTechModal() {
+      if (!techModal) return;
+      techModal.classList.add('hidden');
+      techModal.classList.remove('flex');
+    }
+
+    if (techModal) {
+      techModal.addEventListener('click', (e) => {
+        if (e.target === techModal) closeTechModal();
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeTechModal();
+    });
+  </script>
+</body>
+</html>
+
+  <script src="/js/main.js"></script>
+  <script>
+    const techDetails = {
+      edge: {
+        title: "NVIDIA Jetson Edge AI Platform",
+        category: "Edge Hardware Computing",
+        badgeColor: "bg-sky-100 text-sky-700",
+        icon: "cpu",
+        images: [
+          "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80"
+        ],
+        description: "AXENTRON deploys NVIDIA Jetson Orin Nano Developer Kits running Ubuntu OS and TensorRT optimizations. Connected with Waveshare 7-inch HDMI LCD screens, OpenCV streams real-time visual inspection with under 15ms latency.",
+        highlights: [
+          "NVIDIA Jetson Orin Nano Developer Kit Execution",
+          "Waveshare 7-inch HDMI LCD Live Stream Dashboard",
+          "OpenCV Real-time Video Stream Frame Buffer Processing",
+          "Streamlit Visual Interface for Live Safety Telemetry"
+        ]
+      },
+      iot: {
+        title: "ESP32 Embedded Microcontrollers & Sensors",
+        category: "Microcontrollers & Sensors",
+        badgeColor: "bg-indigo-100 text-indigo-700",
+        icon: "wifi",
+        images: [
+          "https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80"
+        ],
+        description: "We engineer fault-tolerant embedded systems powered by ESP32 microcontrollers and Arduino IDE. We integrate L298N motor drivers, 230V AC optocoupler relays, PIR motion sensors, DHT11 environment sensors, and Benewake ToF LiDAR modules.",
+        highlights: [
+          "ESP32 Microcontroller & Arduino IDE C++ Firmware",
+          "L298N Dual H-Bridge Motor Driver PWM Trajectory Control",
+          "Benewake TF-Luna & TFmini LiDAR Ranging Integration",
+          "230V AC Optocoupler Isolated Relay Switching Modules"
+        ]
+      },
+      neural: {
+        title: "YOLOv8 & YOLOv11 Deep Neural Networks",
+        category: "AI Models & Computer Vision",
+        badgeColor: "bg-emerald-100 text-emerald-700",
+        icon: "eye",
+        images: [
+          "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80"
+        ],
+        description: "Custom PyTorch neural network training for safety gear compliance detection. Our custom datasets classify industrial Personal Protective Equipment (helmets, gloves, safety shoes, vests) alongside non-compliance classes in real-time.",
+        highlights: [
+          "YOLOv8 & YOLOv11 Multi-Class Custom Safety Models",
+          "MD5 Hashing & Polygon Bounding Box Dataset Processing",
+          "Real-time Non-Compliance Detection & Alarm Triggers",
+          "PyTorch Model TensorRT Quantization for Edge Hardware"
+        ]
+      },
+      fullstack: {
+        title: "Enterprise Web & REST API Architecture",
+        category: "Full-Stack Software Architecture",
+        badgeColor: "bg-amber-100 text-amber-800",
+        icon: "layers",
+        images: [
+          "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=600&q=80",
+          "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80"
+        ],
+        description: "Scalable backend services crafted with Node.js Express and Java Spring Boot REST API controllers. Connected to React single page applications with Tailwind CSS and backed by MongoDB and MySQL databases.",
+        highlights: [
+          "Node.js Express & Java Spring Boot REST API Architecture",
+          "React Single Page Applications with Tailwind CSS Styling",
+          "MongoDB & MySQL Relational Schemas with ORM Data Services",
+          "Postman Verified API Endpoints with Rate Limiting & Auth"
+        ]
+      }
+    };
+
+    function openTechModal(key) {
+      const data = techDetails[key];
+      if (!data) return;
+
+      const modal = document.getElementById('techModal');
+      const content = document.getElementById('techModalContent');
+
+      content.innerHTML = `
+        <div class="mb-5">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full ${data.badgeColor} text-xs font-bold uppercase tracking-wider mb-2">
+            <i data-lucide="${data.icon}" class="w-4 h-4"></i> ${data.category}
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">${data.title}</h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 mb-5">
+          ${data.images.map(img => `
+            <div class="rounded-xl overflow-hidden h-36 border border-slate-200 shadow-sm bg-slate-100">
+              <img src="${img}" class="w-full h-full object-cover">
+            </div>
+          `).join('')}
+        </div>
+
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5">${data.description}</p>
+
+        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/80 mb-6">
+          <h4 class="text-xs font-bold text-slate-900 uppercase tracking-wider mb-3">Key Technical Architecture</h4>
+          <ul class="space-y-2">
+            ${data.highlights.map(h => `
+              <li class="flex items-center gap-2.5 text-xs font-semibold text-slate-700">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 flex-shrink-0"></i>
+                <span>${h}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+
+        <div class="flex gap-4">
+          <a href="/contact" class="flex-1 py-3 bg-gradient-to-r from-blue-700 to-indigo-600 hover:from-blue-800 hover:to-indigo-700 text-white font-bold text-center text-xs rounded-xl shadow-md transition-all">
+            Inquire Technology Stack
+          </a>
+          <button onclick="closeTechModal()" class="px-6 py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs rounded-xl transition-all">
+            Close
+          </button>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    function closeTechModal() {
+      const modal = document.getElementById('techModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>

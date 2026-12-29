@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engineering Projects & Case Studies | AXENTRON INDUSTRIES</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+  <!-- TOP UTILITY BAR -->
+  
+
+  <!-- HEADER WITH CKLOGO.PNG -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/85 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-2.5 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3 group select-none">
+        <div class="relative flex items-center gap-3">
+          <img src="/assets/images/cklogo.png" alt="AXENTRON INDUSTRIES" onerror="this.onerror=null; this.src='/assets/images/ax.png';" class="h-10 sm:h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="/" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Home</a>
+        <a href="/about" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">About Us</a>
+        <a href="/services" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Services</a>
+        <a href="/technologies" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Technologies</a>
+        <a href="/projects" class="py-1 border-b-2 border-sky-600 text-sky-600 font-bold transition-all">Projects</a>
+        <a href="/contact" class="py-1 border-b-2 border-transparent hover:text-sky-600 transition-all">Contact</a>
+      </nav>
+
+      <a href="/contact" class="hidden sm:inline-flex px-6 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-blue-700 to-indigo-600 hover:from-blue-800 hover:to-indigo-700 rounded-xl shadow-md hover:shadow-sky-500/20 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300">
+        Get in Touch
+      </a>
+      
+      <button id="menuBtn" class="md:hidden p-2 text-slate-700 hover:text-sky-600 transition-colors">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 animate-fade-in shadow-lg">
+      <a href="/" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Home</a>
+      <a href="/about" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">About Us</a>
+      <a href="/services" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Services</a>
+      <a href="/technologies" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Technologies</a>
+      <a href="/projects" class="block font-bold text-sky-600 py-1">Projects</a>
+      <a href="/contact" class="block text-slate-600 hover:text-sky-600 py-1 font-semibold transition-colors">Contact</a>
+    </div>
+  </header>
+
+  <!-- BANNER SECTION -->
+  <section class="relative py-16 border-b border-slate-800 overflow-hidden bg-slate-900 text-white">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1920&q=80" alt="AXENTRON Projects Banner" class="w-full h-full object-cover object-center opacity-45 filter brightness-125">
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-900/50 to-slate-950/80"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center animate-fade-in">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/20 border border-sky-400/30 text-sky-300 font-bold text-xs uppercase tracking-wider backdrop-blur-md shadow-lg mb-3">
+        <i data-lucide="folder-check" class="w-4 h-4 text-sky-400"></i>
+        ENGINEERING CASE STUDIES
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black tracking-tight mt-1 mb-3 text-white drop-shadow-md">
+        Deployed <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300">Industrial Projects</span>
+      </h1>
+      <p class="text-sm sm:text-base text-slate-100 font-medium max-w-2xl mx-auto leading-relaxed drop-shadow">
+        Click any project card below to inspect full deployment architectures, telemetry performance, CAD images, and hardware specifications.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION (10 CARDS WITH CLICK MODAL) -->
+  <section class="py-16 bg-slate-50 flex-grow">
+    <div class="max-w-6xl mx-auto px-6 space-y-12">
+
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto space-y-3">
+        <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+          Featured Engineering & Design Deployments
+        </h2>
+        <div class="w-20 h-1.5 bg-sky-500 mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Projects List -->
+      <div class="space-y-8">
+
+        <!-- Project 1: Robotic Arm Design -->
+        <div onclick="openProjectModal('proj1')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-sky-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="assets/images/em.png" alt="Robotic Arm Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-sky-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-sky-100 text-sky-700 text-[11px] font-bold uppercase tracking-wider">Kinematics & Multi-Axis Controls</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-sky-600 transition-colors">1. Robotic Arm Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              We engineered a high-precision 6-DOF industrial robotic arm featuring dynamic inverse kinematics, planetary gear reducer assemblies, and high-torque AC servo motor linkages. This design integrates lightweight aluminum alloy housing shells with internal wire routing channels to guarantee vibration-free 3D spatial motion during heavy industrial material transfers.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-sky-50 text-sky-700 text-[11px] font-bold border border-sky-200">6-DOF Kinematics</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">SolidWorks CAD</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Servo Linkages</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Pick-and-Place Robot Design -->
+        <div onclick="openProjectModal('proj2')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-indigo-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/pick_robo.jpg" alt="Pick-and-Place Robot Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-indigo-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 text-[11px] font-bold uppercase tracking-wider">High-Speed Material Sorting</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">2. Pick-and-Place Robot Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Designed specifically for high-throughput packaging lines, this Delta-kinematic pick-and-place system utilizes carbon fiber parallel arms coupled with multi-head pneumatic vacuum cups. The architecture achieves lightning-fast cycle speeds exceeding 120 picks per minute with placement precision under ±0.05mm.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-bold border border-indigo-200">Delta Kinematics</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Vacuum EOAT</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">High Speed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Industrial Automation Machine Design -->
+        <div onclick="openProjectModal('proj3')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-emerald-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/mac1.jpg" alt="Industrial Automation Machine Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-emerald-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-[11px] font-bold uppercase tracking-wider">Turnkey Plant Machinery</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">3. Industrial Automation Machine Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              A comprehensive automated assembly platform engineered for multi-stage component insertion, pneumatic pressing, and automatic torque verification. The system features modular linear motion rails, integrated PLC control enclosures, safety light curtains, and live digital dashboard telemetry displays.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-bold border border-emerald-200">PLC Integration</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Linear Motion</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Automated Pressing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Product Enclosure Design -->
+        <div onclick="openProjectModal('proj4')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-purple-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/Enclose1.webp" alt="Product Enclosure Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-purple-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-purple-100 text-purple-700 text-[11px] font-bold uppercase tracking-wider">Ergonomic Plastic & Metal Housings</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-purple-600 transition-colors">4. Product Enclosure Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Custom IP67 weatherproof enclosures engineered for rugged edge computing hardware and IoT sensor gateways. Modeled in SolidWorks with injection-molded draft angles, internal PCB mounting standoffs, silicone gasket seal grooves, and integrated aluminum heat dissipation fins.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-purple-50 text-purple-700 text-[11px] font-bold border border-purple-200">IP67 Waterproof</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Injection Molding</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Thermal Sink</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Conveyor System Design -->
+        <div onclick="openProjectModal('proj5')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-amber-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/con4.png" alt="Conveyor System Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-amber-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-[11px] font-bold uppercase tracking-wider">Automated Material Handling</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-amber-600 transition-colors">5. Conveyor System Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Industrial heavy-duty modular belt and powered roller conveyor layout engineered with structural T-slot aluminum extrusions, VFD motor controllers, pneumatic sorting arms, and photoelectric position sensors for real-time tracking across manufacturing floors.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 text-[11px] font-bold border border-amber-200">VFD Motor Control</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Extrusion Framing</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Pneumatic Diverters</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Pneumatic System Design -->
+        <div onclick="openProjectModal('proj6')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-rose-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/pnem1.png" alt="Pneumatic System Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-rose-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-700 text-[11px] font-bold uppercase tracking-wider">Fluid Power & Actuation</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-rose-600 transition-colors">6. Pneumatic System Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Custom pneumatic circuit design featuring double-acting linear cylinders, solenoid valve manifold blocks, pressure regulators, and air filter-regulator-lubricator (FRL) units for high-speed automated clamping, lifting, and pushing operations.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-rose-50 text-rose-700 text-[11px] font-bold border border-rose-200">FRL Manifolds</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Solenoid Valves</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Double-Acting Cylinders</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 7: Mechanical Component Design -->
+        <div onclick="openProjectModal('proj7')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-cyan-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/mec3.jpg" alt="Mechanical Component Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-cyan-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-cyan-100 text-cyan-700 text-[11px] font-bold uppercase tracking-wider">Precision Mechanical Parts</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-cyan-600 transition-colors">7. Mechanical Component Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Precision mechanical parts engineered for heavy-duty torque transmission and fatigue endurance. Includes custom gearboxes, helical spur gears, spline shafts, and bearing pillow blocks modeled with strict GD&T tolerances for 5-axis CNC machining.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-cyan-50 text-cyan-700 text-[11px] font-bold border border-cyan-200">GD&T Standards</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">CNC Machinable</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Stress Analyzed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 8: Fixture and Jig Design -->
+        <div onclick="openProjectModal('proj8')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-teal-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/fix2.jpg" alt="Fixture and Jig Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-teal-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-teal-100 text-teal-700 text-[11px] font-bold uppercase tracking-wider">Tooling & Manufacturing Support</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-teal-600 transition-colors">8. Fixture and Jig Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Robotic welding fixtures and CNC machining jigs engineered with pneumatic toggle clamps and hardened steel locating pins. Designed for quick-change modular baseplates to maintain repeatable alignment and reduce setup time during high-volume production.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-teal-50 text-teal-700 text-[11px] font-bold border border-teal-200">Welding Fixtures</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Locating Pins</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Quick-Clamping</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 9: End-of-Arm Tooling (EOAT) Design -->
+        <div onclick="openProjectModal('proj9')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-blue-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/eot.webp" alt="End-of-Arm Tooling Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-blue-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-[11px] font-bold uppercase tracking-wider">Robotic Grippers & Effectors</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">9. End-of-Arm Tooling (EOAT) Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Ultra-lightweight carbon fiber End-of-Arm Tooling (EOAT) tailored for industrial robot arms. Incorporates dual-parallel mechanical grippers, adaptive vacuum suction cups, and embedded proximity sensors for damage-free workpiece handling.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 text-blue-700 text-[11px] font-bold border border-blue-200">Parallel Grippers</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Carbon Fiber</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Pressure Sensors</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 10: Machine Frame and Structure Design -->
+        <div onclick="openProjectModal('proj10')" class="cursor-pointer bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-xl hover:border-violet-500 transition-all flex flex-col md:flex-row items-center gap-6 sm:gap-8 group">
+          <div class="w-full md:w-2/5 shrink-0 rounded-xl overflow-hidden h-48 sm:h-56 bg-slate-100 border border-slate-200 relative">
+            <img src="/assets/images/frame2.jpg" alt="Machine Frame Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent flex items-end p-3">
+              <span class="text-white text-xs font-bold flex items-center gap-1.5"><i data-lucide="maximize-2" class="w-3.5 h-3.5 text-violet-400"></i> Click to View Specs & Gallery</span>
+            </div>
+          </div>
+          <div class="w-full md:w-3/5 space-y-3">
+            <span class="inline-block px-3 py-1 rounded-full bg-violet-100 text-violet-700 text-[11px] font-bold uppercase tracking-wider">Structural Frameworks & Chassis</span>
+            <h3 class="text-2xl font-bold text-slate-900 group-hover:text-violet-600 transition-colors">10. Machine Frame and Structure Design</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Structural tubular steel welded frames engineered for high-vibration CNC platforms and robotic workcells. Reinforced with corner gussets, leveling dampeners, and Finite Element Analysis (FEA) stress validation to guarantee zero structural deflection.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-violet-50 text-violet-700 text-[11px] font-bold border border-violet-200">FEA Stress Verified</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Welded Tubular Steel</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-bold">Vibration Damped</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DYNAMIC PROJECT MODAL POPUP -->
+  <div id="projectModal" class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md hidden items-center justify-center p-4 transition-all duration-300">
+    <div class="bg-white rounded-3xl max-w-3xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative animate-fade-in overflow-hidden max-h-[90vh] overflow-y-auto">
+      
+      <!-- Close Button -->
+      <button onclick="closeProjectModal()" class="absolute top-5 right-5 p-2 rounded-full bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors z-10">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <!-- Dynamic Content Container -->
+      <div id="projectModalContent"></div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER WITH ESIMG.PNG LOGO -->
+  <footer class="mt-auto bg-slate-950 text-slate-200 py-12 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+      
+      <!-- Brand & Info with esimg.png -->
+      <div class="md:col-span-4 space-y-4">
+        <div class="flex items-center gap-3">
+          <img src="/assets/images/esimg.png" class="w-44 md:w-56 h-auto" alt="">
+          </div>
+        <p class="text-slate-300 text-xs leading-relaxed">
+          Pioneering Next-Gen Industrial Engineering, Edge AI Computer Vision, Autonomous Robotic Systems, and Smart IoT Automations globally.
+        </p>
+        
+        <div class="pt-3 space-y-2">
+          <h4 class="font-bold text-white text-xs uppercase tracking-widest text-sky-400">Contact Us</h4>
+          <div class="space-y-1.5 text-xs">
+            <p class="text-white font-bold flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-sky-400"></i> Axentronindustries@gmail.com</p>
+            <p class="text-white font-bold flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-emerald-400"></i> +91 8148191701</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- India Office -->
+      
+
+      <!-- US Office -->
+      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
+        <div class="flex items-center gap-3">
+          <svg class="w-7 h-5 rounded shadow-sm object-cover border border-slate-200" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" aria-label="Poland flag">
+  <rect width="640" height="240" fill="#ffffff" />
+  <rect y="240" width="640" height="240" fill="#dc143c" />
+</svg>
+
+          <h4 class="font-bold text-black text-base">Poland headquarters</h4>
+        </div>
+              <div class="font-bold text-xs leading-relaxed space-y-1">
+          <strong class="block text-sky-400">Jana Kasprowicza 12/58</strong>
+          <strong class="block text-black">01-871 Warszawa, Poland</strong>
+          <strong class="block text-red-400">+48 793 916 894</strong>
+        </div>
+      </div>
+
+      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
+        <div class="flex items-center gap-3">
+          <svg class="w-7 h-5 rounded shadow-sm object-cover" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg">
+            <rect fill="#f93" width="900" height="200"/>
+            <rect fill="#fff" y="200" width="900" height="200"/>
+            <rect fill="#128807" y="400" width="900" height="200"/>
+            <g transform="translate(450,300)">
+              <circle r="92.5" fill="#000088"/>
+              <circle r="88" fill="#fff"/>
+              <circle r="11.5" fill="#000088"/>
+              <g><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(15)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(30)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(45)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(60)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(75)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(90)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(105)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(120)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(135)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(150)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              <g transform="rotate(165)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+            </g>
+          </svg>
+          <h4 class="font-bold text-black text-base">India</h4>
+        </div>
+        <div class="font-bold text-xs leading-relaxed space-y-1">
+          <strong class="block text-sky-400">1st Floor, No 10 Subramaniapuram 4th Street</strong>
+          <strong class="block text-black">MADURAI,TAMIL NADU 625011</strong>
+          <strong class="block text-red-400">8148191701</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-slate-800 text-center text-xs text-slate-400">
+      <p>© 2026 AXENTRON INDUSTRIES. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script>
+    const projectDetails = {
+      proj1: {
+        title: "6-DOF Industrial Robotic Arm Design",
+        category: "Kinematics & Multi-Axis Controls",
+        badgeColor: "bg-sky-100 text-sky-700",
+        icon: "cpu",
+        images: [
+          "/assets/images/arm2.jpg",
+          "https://images.pexels.com/photos/6153356/pexels-photo-6153356.jpeg"
+        ],
+        description: "AXENTRON engineered a heavy-duty 6-DOF industrial robotic arm built for high-precision component pick-and-place and welding applications. Built with high-torque AC servo drives, planetary gear reducers, and real-time trajectory kinematics in SolidWorks, the system delivers ±0.02mm repeatability.",
+        specs: [
+          "Payload Capacity: Up to 15 kg dynamic load",
+          "Reach Radius: 1250 mm maximum 3D working envelope",
+          "Kinematic Controllers: Real-time inverse kinematics solver",
+          "Enclosure Rating: Dust-tight IP65 joint seals"
+        ]
+      },
+      proj2: {
+        title: "Delta Kinematic Pick-and-Place System",
+        category: "High-Speed Material Sorting",
+        badgeColor: "bg-indigo-100 text-indigo-700",
+        icon: "zap",
+        images: [
+          "/assets/images/pick11.avif",
+          "/assets/images/picking_robot.jpg"
+        ],
+        description: "High-speed Delta robot designed for food, pharmaceutical, and electronic assembly packaging lines. The ultra-light carbon fiber arms are coupled with multi-head pneumatic vacuum cups to perform rapid pick-and-place operations integrated with machine vision sorting.",
+        specs: [
+          "Cycle Rate: Up to 130 picks per minute",
+          "Position Accuracy: ±0.05 mm repeatability",
+          "Structure Material: High-modulus carbon fiber rods",
+          "Gripping Tech: Multi-zone pneumatic vacuum suction array"
+        ]
+      },
+      proj3: {
+        title: "Turnkey Industrial Assembly & Pressing Machine",
+        category: "Turnkey Plant Machinery",
+        badgeColor: "bg-emerald-100 text-emerald-700",
+        icon: "settings",
+        images: [
+          "assets/images/mac2.jpg",
+          "assets/images/mac3.jpg"
+        ],
+        description: "Custom automated machine engineered for multi-stage pressing, component fastening, and automatic torque validation. Features integrated Siemens PLC control cabinets, safety light curtains, pneumatic press cylinders, and real-time operator SCADA touchpanels.",
+        specs: [
+          "Press Force: 50 kN load-cell monitored press ram",
+          "Cycle Control: Siemens S7-1500 PLC with Ethernet/IP",
+          "Safety System: Category 4 optical safety curtains",
+          "Data Logging: SCADA live database pressure curve export"
+        ]
+      },
+      proj4: {
+        title: "Rugged Outdoor IP67 Product Enclosure",
+        category: "Ergonomic Plastic & Metal Housings",
+        badgeColor: "bg-purple-100 text-purple-700",
+        icon: "box",
+        images: [
+          "assets/images/enclose2.png",
+          "assets/images/Enclosure2.webp"
+        ],
+        description: "Weather-proof IP67 enclosure engineered in SolidWorks for local NVIDIA Jetson Orin Nano edge gateways. Features injection-molded ABS-PC blends, internal PCB standoff bosses, silicone O-ring gaskets, and passive aluminum heat dissipation fins.",
+        specs: [
+          "Ingress Protection: IP67 dust & liquid waterproof",
+          "Thermal Dissipation: Integrated extruded aluminum heat-sink",
+          "Manufacturing Process: Plastic injection molding & CNC milling",
+          "Mounting Type: Universal DIN-rail & pole mount brackets"
+        ]
+      },
+      proj5: {
+        title: "Modular Powered Roller Conveyor System",
+        category: "Automated Material Handling",
+        badgeColor: "bg-amber-100 text-amber-800",
+        icon: "truck",
+        images: [
+          "assets/images/conveyor-sorter.jpg",
+          "assets/images/con1.jpg"
+        ],
+        description: "Heavy-duty conveyor platform built with anodized T-slot aluminum profiles, variable frequency motor drives (VFD), pneumatic diverter arms, and photoelectric tracking sensors for seamless factory material distribution.",
+        specs: [
+          "Conveyor Speed: 0.2 to 2.5 m/s variable speed control",
+          "Load Capacity: 250 kg per linear meter",
+          "Structure: Heavy anodized 80x80 aluminum extrusions",
+          "Automation: Photo-electric sensor array with PLC gating"
+        ]
+      },
+      proj6: {
+        title: "Industrial Pneumatic Actuation Circuit",
+        category: "Fluid Power & Actuation",
+        badgeColor: "bg-rose-100 text-rose-700",
+        icon: "wind",
+        images: [
+          "assets/images/pnem1.png",
+          "assets/images/pnem3.webp"
+        ],
+        description: "Complete pneumatic schematic and manifold design incorporating 5/2 solenoid directional control valves, double-acting linear cylinders, air regulators, and FRL filtration units for multi-stage automated clamping.",
+        specs: [
+          "Operating Pressure: 6 to 10 bar compressed air supply",
+          "Actuators: Double-acting ISO 15552 pneumatic cylinders",
+          "Manifold Block: Anodized aluminum solenoid valve bank",
+          "Filtration: FRL unit with auto-drain moisture separators"
+        ]
+      },
+      proj7: {
+        title: "Precision Gearbox & Spline Shaft Components",
+        category: "Precision Mechanical Parts",
+        badgeColor: "bg-cyan-100 text-cyan-700",
+        icon: "disc",
+        images: [
+          "assets/images/mec1.png",
+          "assets/images/mec2.png"
+        ],
+        description: "Custom mechanical power transmission components engineered for extreme torque environments. Features case-hardened alloy steel helical spur gears, involute spline shafts, and bearing pillow blocks with strict GD&T tolerances.",
+        specs: [
+          "Gear Profile: Case-hardened 20MnCr5 helical spur gearing",
+          "Tolerance Class: ISO Grade 6 precision machining",
+          "Bearing Blocks: Heavy-duty tapered roller bearing housings",
+          "Analysis: FEA fatigue stress and contact tooth analysis"
+        ]
+      },
+      proj8: {
+        title: "Robotic Welding & CNC Machining Fixtures",
+        category: "Tooling & Manufacturing Support",
+        badgeColor: "bg-teal-100 text-teal-700",
+        icon: "tool",
+        images: [
+          "assets/images/jig2.jpg",
+          "assets/images/fit.avif"
+        ],
+        description: "Robust welding and machining jigs designed to lock complex metal workpieces into position. Features pneumatic toggle clamps, hardened steel locating pins, and quick-change zero-point baseplates to maximize shop floor throughput.",
+        specs: [
+          "Clamping Type: Pneumatic toggle clamps with sensor feedback",
+          "Alignment Pins: Hardened tool steel (60-62 HRC) dowels",
+          "Baseplate: Modular zero-point quick clamping system",
+          "Repeatability: Locating accuracy within ±0.01 mm"
+        ]
+      },
+      proj9: {
+        title: "Carbon Fiber End-of-Arm Tooling (EOAT)",
+        category: "Robotic Grippers & Effectors",
+        badgeColor: "bg-blue-100 text-blue-700",
+        icon: "crosshair",
+        images: [
+          "assets/images/eoat3.jpg",
+          "assets/images/eoat1.jpg"
+          
+        ],
+        description: "Lightweight carbon fiber end-effector designed for articulated robot arms. Features dual parallel pneumatic jaw grippers, silicone vacuum suction pads, and tactile force feedback sensors to safely handle delicate components.",
+        specs: [
+          "Arm Payload Impact: Weighs less than 1.8 kg total",
+          "Gripper Type: Dual parallel pneumatic jaws with polyurethane pads",
+          "Tactile Sensing: Integrated digital vacuum and pressure switches",
+          "Quick Changer: Automatic robotic tool changer interface"
+        ]
+      },
+      proj10: {
+        title: "Welded Structural Steel Machine Chassis",
+        category: "Structural Frameworks & Chassis",
+        badgeColor: "bg-violet-100 text-violet-700",
+        icon: "layers",
+        images: [
+          "assets/images/frame1.jpg",
+          "assets/images/frame3.jpg"
+        ],
+        description: "Heavy-duty structural machine frame engineered for high-vibration CNC platforms and robotic workcells. Reinforced with corner gusset plates, leveling vibration dampeners, and Finite Element Analysis (FEA) dynamic modal stress testing.",
+        specs: [
+          "Material: Heavy-wall square tubular steel (ASTM A500)",
+          "Vibration Control: Elastomeric leveling mounts",
+          "Surface Treatment: Industrial powder-coated epoxy finish",
+          "Stress Verification: FEA modal & static deflection verified"
+        ]
+      }
+    };
+
+    function openProjectModal(key) {
+      const data = projectDetails[key];
+      if (!data) return;
+
+      const modal = document.getElementById('projectModal');
+      const content = document.getElementById('projectModalContent');
+
+      content.innerHTML = `
+        <div class="mb-5">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full ${data.badgeColor} text-xs font-bold uppercase tracking-wider mb-2">
+            <i data-lucide="${data.icon}" class="w-4 h-4"></i> ${data.category}
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">${data.title}</h2>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 mb-5">
+          ${data.images.map(img => `
+            <div class="rounded-xl overflow-hidden h-40 border border-slate-200 shadow-sm bg-slate-100">
+              <img src="${img}" class="w-full h-full object-cover">
+            </div>
+          `).join('')}
+        </div>
+
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5">${data.description}</p>
+
+        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200/80 mb-6">
+          <h4 class="text-xs font-bold text-slate-900 uppercase tracking-wider mb-3">Technical Specifications & Highlights</h4>
+          <ul class="space-y-2">
+            ${data.specs.map(spec => `
+              <li class="flex items-center gap-2.5 text-xs font-semibold text-slate-700">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 flex-shrink-0"></i>
+                <span>${spec}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+
+        <div class="flex gap-4">
+          <a href="/contact" class="flex-1 py-3 bg-gradient-to-r from-blue-700 to-indigo-600 hover:from-blue-800 hover:to-indigo-700 text-white font-bold text-center text-xs rounded-xl shadow-md transition-all">
+            Inquire Project Case Study
+          </a>
+          <button onclick="closeProjectModal()" class="px-6 py-3 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs rounded-xl transition-all">
+            Close
+          </button>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('projectModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>

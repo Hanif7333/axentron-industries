@@ -1,0 +1,17 @@
+{
+  "name": "industrial-automation-site",
+  "version": "1.0.0",
+  "description": "Industrial Automation, Robotics, IT Services & Edge AI Platform",
+  "main": "ser.js",
+  "scripts": {
+    "start": "node ser.js",
+    "dev": "nodemon ser.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
