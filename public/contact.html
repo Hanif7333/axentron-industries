@@ -3,20 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact Us & Scope Estimator | AXENTRON INDUSTRIES</title>
+  <title>Contact Us &amp; Scope Estimator | AXENTRON INDUSTRIES</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="stylesheet" href="/css/style.css">
   <style>
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
-    .animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-fade-in { animation: fadeIn 0.55s ease-out forwards; }
+    .animate-float { animation: floatSlow 5s ease-in-out infinite; }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+
+    /* Smooth fluid scaling across mobile, normal laptop & big gaming laptops */
+    html {
+      font-size: clamp(14px, 0.9vw + 8px, 20px);
+    }
+
+    /* Prevent horizontal scrollbar on any screen */
+    body {
+      overflow-x: hidden;
+    }
+
+    /* Make main containers adapt nicely to every screen width */
+    .max-w-\[1600px\],
+    .max-w-7xl {
+      width: 100%;
+      max-width: min(92vw, 1760px);
+      margin-left: auto;
+      margin-right: auto;
+    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
 
   <!-- HEADER WITH CKLOGO.PNG -->
   <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/85 shadow-sm transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-6 py-2.5 flex items-center justify-between">
+    <div class="max-w-[1600px] w-full mx-auto px-6 lg:px-12 py-3 flex items-center justify-between">
       <a href="/" class="flex items-center gap-3 group select-none">
         <div class="relative flex items-center gap-3">
           <img src="/assets/images/cklogo.png" alt="AXENTRON INDUSTRIES" onerror="this.onerror=null; this.src='/assets/images/ax.png';" class="h-10 sm:h-12 w-auto object-contain group-hover:scale-105 transition-transform duration-300">
@@ -54,7 +92,7 @@
   </header>
 
   <!-- BANNER SECTION -->
-  <section class="relative py-16 border-b border-slate-800 overflow-hidden bg-slate-900 text-white">
+  <section class="relative py-16 lg:py-24 border-b border-slate-800 overflow-hidden bg-slate-900 text-white">
     <div class="absolute inset-0 z-0">
       <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1920&q=80" alt="AXENTRON Contact Banner" class="w-full h-full object-cover object-center opacity-40 filter brightness-110">
       <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-900/50 to-slate-950/80"></div>
@@ -63,10 +101,10 @@
     <div class="relative z-10 max-w-5xl mx-auto px-6 text-center animate-fade-in">
       <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/20 border border-sky-400/30 text-sky-300 font-bold text-xs uppercase tracking-wider backdrop-blur-md shadow-lg mb-3">
         <i data-lucide="calculator" class="w-4 h-4 text-sky-400"></i>
-        INTERACTIVE SCOPE & CONSULTATION
+        INTERACTIVE SCOPE &amp; CONSULTATION
       </span>
       <h1 class="text-3xl sm:text-5xl font-black tracking-tight mt-1 mb-3 text-white drop-shadow-md">
-        Project Estimator & <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300">Engineering Inquiry</span>
+        Project Estimator &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300">Engineering Inquiry</span>
       </h1>
       <p class="text-sm sm:text-base text-slate-100 font-medium max-w-2xl mx-auto leading-relaxed drop-shadow">
         Select your project requirements below to estimate execution timeline and hardware/software stack.
@@ -75,14 +113,14 @@
   </section>
 
   <!-- ESTIMATOR & CONTACT FORM GRID -->
-  <section class="py-16 bg-slate-50 flex-grow animate-fade-in">
-    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-12 gap-8 items-start">
+  <section class="py-16 lg:py-20 bg-slate-50 flex-grow">
+    <div class="max-w-[1600px] mx-auto px-6 lg:px-12 grid lg:grid-cols-12 gap-8 items-start">
       
       <!-- INTERACTIVE ESTIMATOR WIDGET (LEFT COLUMN) -->
-      <div class="lg:col-span-5 space-y-6">
-        <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-800">
+      <div class="lg:col-span-5 space-y-6 reveal">
+        <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-xl border border-slate-800 hover:border-sky-500/40 transition-all duration-300">
           <div class="flex items-center gap-3 mb-6 pb-4 border-b border-slate-800">
-            <div class="w-10 h-10 rounded-xl bg-sky-600 flex items-center justify-center shrink-0">
+            <div class="w-10 h-10 rounded-xl bg-sky-600 flex items-center justify-center shrink-0 animate-float">
               <i data-lucide="sliders" class="w-5 h-5 text-white"></i>
             </div>
             <div>
@@ -93,39 +131,39 @@
 
           <!-- Module Checkboxes -->
           <div class="space-y-3 mb-6">
-            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 transition-all">
+            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 hover:bg-slate-800 transition-all">
               <input type="checkbox" value="automation" onchange="calculateScope()" class="est-check w-4 h-4 text-sky-600 rounded bg-slate-900 border-slate-700 focus:ring-sky-500" checked>
               <div class="text-xs">
                 <div class="font-bold text-white">Industrial Automation / SCADA</div>
-                <div class="text-slate-400 text-[11px]">PLC Logic & Relay Switching</div>
+                <div class="text-slate-400 text-[11px]">PLC Logic &amp; Relay Switching</div>
               </div>
             </label>
 
-            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 transition-all">
+            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 hover:bg-slate-800 transition-all">
               <input type="checkbox" value="edgeai" onchange="calculateScope()" class="est-check w-4 h-4 text-sky-600 rounded bg-slate-900 border-slate-700 focus:ring-sky-500" checked>
               <div class="text-xs">
-                <div class="font-bold text-white">Edge AI & YOLO Vision</div>
-                <div class="text-slate-400 text-[11px]">NVIDIA Jetson & Safety Detection</div>
+                <div class="font-bold text-white">Edge AI &amp; YOLO Vision</div>
+                <div class="text-slate-400 text-[11px]">NVIDIA Jetson &amp; Safety Detection</div>
               </div>
             </label>
 
-            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 transition-all">
+            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 hover:bg-slate-800 transition-all">
               <input type="checkbox" value="iot" onchange="calculateScope()" class="est-check w-4 h-4 text-sky-600 rounded bg-slate-900 border-slate-700 focus:ring-sky-500">
               <div class="text-xs">
-                <div class="font-bold text-white">ESP32 & Embedded Sensors</div>
-                <div class="text-slate-400 text-[11px]">LiDAR, Temp & Motor Control</div>
+                <div class="font-bold text-white">ESP32 &amp; Embedded Sensors</div>
+                <div class="text-slate-400 text-[11px]">LiDAR, Temp &amp; Motor Control</div>
               </div>
             </label>
 
-            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 transition-all">
+            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 hover:bg-slate-800 transition-all">
               <input type="checkbox" value="webapp" onchange="calculateScope()" class="est-check w-4 h-4 text-sky-600 rounded bg-slate-900 border-slate-700 focus:ring-sky-500">
               <div class="text-xs">
-                <div class="font-bold text-white">Full-Stack Web & REST API</div>
+                <div class="font-bold text-white">Full-Stack Web &amp; REST API</div>
                 <div class="text-slate-400 text-[11px]">React, Node.js / Spring Boot Dashboard</div>
               </div>
             </label>
 
-            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 transition-all">
+            <label class="flex items-center gap-3 p-3.5 bg-slate-800/80 rounded-xl border border-slate-700/60 cursor-pointer hover:border-sky-500 hover:bg-slate-800 transition-all">
               <input type="checkbox" value="cad" onchange="calculateScope()" class="est-check w-4 h-4 text-sky-600 rounded bg-slate-900 border-slate-700 focus:ring-sky-500">
               <div class="text-xs">
                 <div class="font-bold text-white">SolidWorks 3D CAD Enclosure</div>
@@ -150,8 +188,8 @@
       </div>
 
       <!-- FORM SECTION (RIGHT COLUMN) -->
-      <div class="lg:col-span-7">
-        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-md">
+      <div class="lg:col-span-7 reveal reveal-delay-1">
+        <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-md hover:shadow-xl transition-all duration-300">
           <div class="mb-6">
             <h2 class="text-2xl font-extrabold text-slate-900">Direct Engineering Consultation</h2>
             <p class="text-slate-600 text-sm mt-1">Fill in details below to send your requirements to AXENTRON INDUSTRIES.</p>
@@ -172,16 +210,16 @@
             <div>
               <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Primary Domain Focus</label>
               <select id="service" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-transparent focus:outline-none transition-all bg-slate-50/50 hover:bg-white text-sm">
-                <option value="Industrial Automation">Industrial Automation & SCADA</option>
-                <option value="Robotics & Mechanical">Robotics & Motor Control</option>
-                <option value="AI, ML & Edge AI">Edge AI & YOLO Vision Systems</option>
-                <option value="IT Services & Web">Full-Stack Web & REST APIs</option>
-                <option value="3D CAD Design">3D CAD Design & Enclosures</option>
+                <option value="Industrial Automation">Industrial Automation &amp; SCADA</option>
+                <option value="Robotics & Mechanical">Robotics &amp; Motor Control</option>
+                <option value="AI, ML & Edge AI">Edge AI &amp; YOLO Vision Systems</option>
+                <option value="IT Services & Web">Full-Stack Web &amp; REST APIs</option>
+                <option value="3D CAD Design">3D CAD Design &amp; Enclosures</option>
               </select>
             </div>
 
             <div>
-              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Project Scope & Specs *</label>
+              <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Project Scope &amp; Specs *</label>
               <textarea id="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-sky-500 focus:border-transparent focus:outline-none transition-all bg-slate-50/50 hover:bg-white text-sm" placeholder="Briefly describe your hardware/software scope..."></textarea>
             </div>
 
@@ -204,20 +242,20 @@
     </div>
   </div>
 
- <!-- FOOTER WITH ESIMG.PNG LOGO -->
-  <footer class="mt-auto bg-slate-950 text-slate-200 py-12 border-t border-slate-800 text-sm">
-    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
+  <!-- FOOTER WITH ESIMG.PNG LOGO -->
+  <footer class="mt-auto bg-slate-950 text-slate-200 py-10 border-t border-slate-800 text-sm">
+    <div class="max-w-[1600px] mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
       
       <!-- Brand & Info with esimg.png -->
       <div class="md:col-span-4 space-y-4">
         <div class="flex items-center gap-3">
-          <img src="/assets/images/esimg.png" class="w-44 md:w-56 h-auto" alt="Axentron Industries">
+          <img src="/assets/images/esimg.png" class="w-44 md:w-52 h-auto" alt="Axentron Industries">
         </div>
         <p class="text-slate-300 text-xs leading-relaxed">
           Pioneering Next-Gen Industrial Engineering, Edge AI Computer Vision, Autonomous Robotic Systems, and Smart IoT Automations globally.
         </p>
         
-        <div class="pt-3 space-y-2">
+        <div class="pt-2 space-y-2">
           <h4 class="font-bold text-xs uppercase tracking-widest text-sky-400">Contact Us</h4>
           <div class="space-y-1.5 text-xs">
             <p class="text-white font-bold flex items-center gap-2">
@@ -228,95 +266,99 @@
             </p>
           </div>
         </div>
-
-        <!-- SOCIAL LINKS: INSTAGRAM & LINKEDIN -->
-        <div class="pt-2 flex flex-col gap-3 text-sm">
-          <a
-            id="axentronindustries"
-            href="https://www.instagram.com/axentronindustries/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Axentron Industries on Instagram"
-            class="text-white font-bold flex items-center gap-3 hover:text-pink-400 transition-colors w-fit"
-          >
-            <img src="/assets/images/insta.png" alt="Instagram" class="w-7 h-7 shrink-0 object-contain">
-            <span>@axentronindustries</span>
-          </a>
-          <a
-            href="https://www.linkedin.com/company/axentron-industries-pvt-ltd/posts/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Axentron Industries on LinkedIn"
-            class="text-white font-bold flex items-center gap-3 hover:text-sky-400 transition-colors w-fit"
-          >
-            <img src="/assets/images/linkedin.png" alt="LinkedIn" class="w-7 h-7 shrink-0 object-contain">
-            <span>Axentron Industries</span>
-          </a>
-        </div>
       </div>
 
-      <!-- Poland Office -->
-      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
-        <div class="flex items-center gap-3">
-          <svg class="w-7 h-5 rounded shadow-sm object-cover border border-slate-200" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" aria-label="Poland flag">
-            <rect width="640" height="240" fill="#ffffff" />
-            <rect y="240" width="640" height="240" fill="#dc143c" />
-          </svg>
-          <h4 class="font-bold text-black text-base">Poland headquarters</h4>
+      <!-- Office Cards Wrapper (Same compact height for both cards) -->
+      <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6 items-stretch">
+        <!-- Poland Office -->
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 border-t-4 border-t-indigo-500 space-y-3 shadow-xl">
+          <div class="flex items-center gap-3">
+            <svg class="w-7 h-5 rounded shadow-sm object-cover border border-slate-200" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" aria-label="Poland flag">
+              <rect width="640" height="240" fill="#ffffff" />
+              <rect y="240" width="640" height="240" fill="#dc143c" />
+            </svg>
+            <h4 class="font-bold text-black text-base">Poland headquarters</h4>
+          </div>
+          <div class="font-bold text-xs leading-relaxed space-y-1">
+            <strong class="block text-sky-500">Jana Kasprowicza 12/58</strong>
+            <strong class="block text-black">01-871 Warszawa, Poland</strong>
+            <strong class="block text-red-500">+48 793 916 894</strong>
+          </div>
         </div>
-        <div class="font-bold text-xs leading-relaxed space-y-1">
-          <strong class="block text-sky-400">Jana Kasprowicza 12/58</strong>
-          <strong class="block text-black">01-871 Warszawa, Poland</strong>
-          <strong class="block text-red-400">+48 793 916 894</strong>
-        </div>
-      </div>
 
-      <!-- India Office -->
-      <div class="md:col-span-4 bg-slate-900/90 p-6 rounded-2xl border border-slate-800 space-y-3 shadow-xl">
-        <div class="flex items-center gap-3">
-          <svg class="w-7 h-5 rounded shadow-sm object-cover" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-label="India flag">
-            <rect fill="#f93" width="900" height="200"/>
-            <rect fill="#fff" y="200" width="900" height="200"/>
-            <rect fill="#128807" y="400" width="900" height="200"/>
-            <g transform="translate(450,300)">
-              <circle r="92.5" fill="#000088"/>
-              <circle r="88" fill="#fff"/>
-              <circle r="11.5" fill="#000088"/>
-              <g><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(15)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(30)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(45)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(60)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(75)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(90)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(105)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(120)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(135)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(150)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-              <g transform="rotate(165)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
-            </g>
-          </svg>
-          <h4 class="font-bold text-black text-base">India</h4>
-        </div>
-        <div class="font-bold text-xs leading-relaxed space-y-1">
-          <strong class="block text-sky-400">1st Floor, No 10 Subramaniapuram 4th Street</strong>
-          <strong class="block text-black">MADURAI, TAMIL NADU 625011</strong>
-          <strong class="block text-red-400">+91 8148191701</strong>
+        <!-- India Office -->
+        <div class="bg-white p-5 rounded-2xl border border-slate-200 border-t-4 border-t-emerald-500 space-y-3 shadow-xl">
+          <div class="flex items-center gap-3">
+            <svg class="w-7 h-5 rounded shadow-sm object-cover" viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-label="India flag">
+              <rect fill="#f93" width="900" height="200"/>
+              <rect fill="#fff" y="200" width="900" height="200"/>
+              <rect fill="#128807" y="400" width="900" height="200"/>
+              <g transform="translate(450,300)">
+                <circle r="92.5" fill="#000088"/>
+                <circle r="88" fill="#fff"/>
+                <circle r="11.5" fill="#000088"/>
+                <g><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(15)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(30)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(45)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(60)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(75)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(90)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(105)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(120)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(135)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(150)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+                <g transform="rotate(165)"><path d="M0-88V-11.5H5.7z" fill="#000088"/><path d="M0-88V-11.5H-5.7z" fill="#000088"/></g>
+              </g>
+            </svg>
+            <h4 class="font-bold text-black text-base">India</h4>
+          </div>
+          <div class="font-bold text-xs leading-relaxed space-y-1">
+            <strong class="block text-sky-500">1st Floor, No 10 Subramaniapuram 4th Street</strong>
+            <strong class="block text-black">MADURAI, TAMIL NADU 625011</strong>
+            <strong class="block text-red-500">+91 8148191701</strong>
+          </div>
         </div>
       </div>
 
     </div>
 
-    <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-slate-800 text-center text-xs text-slate-400">
+    <!-- BOTTOM BAR: COPYRIGHT (LEFT) & SOCIAL ICONS (RIGHT) -->
+    <div class="max-w-[1600px] mx-auto px-6 lg:px-12 mt-8 pt-5 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
       <p>© 2026 AXENTRON INDUSTRIES. All rights reserved.</p>
+
+      <div class="flex items-center gap-3">
+        <!-- LinkedIn -->
+        <a
+          href="https://www.linkedin.com/company/axentron-industries-pvt-ltd/posts/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Axentron Industries on LinkedIn"
+          class="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-sky-400 hover:bg-slate-800 flex items-center justify-center transition-all duration-300"
+        >
+          <img src="/assets/images/linkedin.png" alt="LinkedIn" class="w-5 h-5 object-contain">
+        </a>
+
+        <!-- Instagram -->
+        <a
+          id="axentronindustries"
+          href="https://www.instagram.com/axentronindustries/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Axentron Industries on Instagram"
+          class="w-10 h-10 rounded-full bg-slate-900 border border-slate-700 hover:border-pink-400 hover:bg-slate-800 flex items-center justify-center transition-all duration-300"
+        >
+          <img src="/assets/images/insta.png" alt="Instagram" class="w-5 h-5 object-contain">
+        </a>
+      </div>
     </div>
   </footer>
 
-
-      
   <script src="/js/main.js"></script>
   <script>
-    lucide.createIcons();
+    if (window.lucide) {
+      lucide.createIcons();
+    }
 
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
@@ -324,6 +366,50 @@
       menuBtn.addEventListener('click', () => {
         mobileMenu.classList.toggle('hidden');
       });
+    }
+
+    // Scroll reveal animation observer
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach(el => revealObserver.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('active'));
+    }
+
+    function calculateScope() {
+      const checked = Array.from(document.querySelectorAll('.est-check:checked')).map(el => el.value);
+      const stackMap = {
+        automation: 'PLC Logic, SCADA',
+        edgeai: 'YOLOv11, Jetson Orin',
+        iot: 'ESP32, LiDAR, Sensors',
+        webapp: 'React, Node.js / Spring Boot',
+        cad: 'SolidWorks 3D CAD'
+      };
+      const weeks = checked.length * 1.5;
+      const timelineEl = document.getElementById('estTimeline');
+      const stackEl = document.getElementById('estStack');
+      const gradeEl = document.getElementById('estGrade');
+
+      if (!checked.length) {
+        timelineEl.textContent = 'Select a module';
+        stackEl.textContent = 'None selected';
+        gradeEl.textContent = 'Custom Scope';
+        return;
+      }
+
+      const minW = Math.max(1, Math.floor(weeks));
+      const maxW = minW + 1;
+      timelineEl.textContent = `${minW} – ${maxW} Weeks`;
+      stackEl.textContent = checked.map(k => stackMap[k]).join(', ');
+      gradeEl.textContent = checked.length >= 3 ? 'Turnkey Enterprise' : 'Enterprise Industrial';
     }
 
     function showToast(message) {
